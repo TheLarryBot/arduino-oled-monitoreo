@@ -66,11 +66,11 @@ pip install pyserial psutil
 
 ## 🚀 Uso
 
-**1.** Sube `pc_monitor.ino` al Arduino desde el IDE.
+**1.** Sube `oled.ino` al Arduino desde el IDE.
 
 **2.** Cierra el monitor serial del IDE (libera el puerto).
 
-**3.** Edita el puerto en `monitor.py`:
+**3.** Edita el puerto en `comunicacion-serial.py`:
 ```python
 PUERTO = 'COM3'              # Windows
 # PUERTO = '/dev/ttyUSB0'   # Linux / Mac
@@ -78,7 +78,7 @@ PUERTO = 'COM3'              # Windows
 
 **4.** Ejecuta el script:
 ```bash
-python monitor.py
+python comunicacion-serial.py
 ```
 
 ---
@@ -86,11 +86,11 @@ python monitor.py
 ## 📁 Estructura del proyecto
 
 ```
-pc-monitor-oled/
+arduino-oled-serial-monitoreo/
 ├── arduino/
-│   └── pc_monitor.ino    # Código del Arduino
+│   └── oled.ino    # Código del Arduino
 ├── python/
-│   └── monitor.py        # Script que lee CPU y RAM
+│   └── comunicacion-serial.py        # Script que lee CPU y RAM
 └── README.md
 ```
 
